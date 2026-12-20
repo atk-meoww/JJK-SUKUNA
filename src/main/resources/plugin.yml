@@ -1,0 +1,19 @@
+name: PMNTT
+version: 1.0
+main: me.sukuna.pmntt.PMNTT
+api-version: "1.21"
+description: "Phục Ma Ngự Trù Tử — Plugin triệu hồi và chiến đấu"
+authors: [sukuna]
+folia-supported: true
+
+commands:
+  pmntt:
+    description: "Phục Ma Ngự Trù Tử — lệnh chính"
+    usage: "/pmntt [form2|sure|stop|clear]"
+    permission: pmntt.use
+    aliases: [pmntt]
+
+permissions:
+  pmntt.use:
+    description: "Cho phép dùng lệnh /pmntt"
+    default: op
